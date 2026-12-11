@@ -1,0 +1,7 @@
+{%- comment -%}
+  links/*.md の本文を読み込む。先頭の frontmatter（description のみ）は Jekyll の include では処理されないため、最初の閉じ `---` までを取り除く。
+{%- endcomment -%}
+{%- capture links_raw %}{% include {{ include.file }} %}{% endcapture -%}
+{{ links_raw | split: "
+---
+" | last }}
