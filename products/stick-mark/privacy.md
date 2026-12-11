@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Stick Mark Privacy Policy
+description: Privacy policy for the Stick Mark app. Explains that notes and settings stay on the device or in the user's own iCloud account, that the developer receives no data, and that there is no analytics, advertising or tracking. The Japanese version is official, with an English translation.
 permalink: /products/stick-mark/privacy/
 product:
   name: Stick Mark

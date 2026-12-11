@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Pick Engine
+description: Product page for Pick Engine, a Chrome extension that splits address-bar searches across the search engines you choose by weighted random pick, with named groups of engines and no external relay. Gives the install link, support contact and links to the privacy policy, terms and changelog.
 permalink: /products/chrome-pick-engine/
 product:
   name: Pick Engine

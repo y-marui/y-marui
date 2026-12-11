@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Library Check for Zotero Privacy Policy
+description: Privacy policy for the Library Check for Zotero extension. Explains that page URLs, paper metadata and Zotero lookups are processed on the device, that nothing is sent to the developer or third parties, and which permissions it uses. The Japanese version is official, with an English translation.
 permalink: /products/chrome-library-check-for-zotero/privacy/
 product:
   name: Library Check for Zotero

@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Log Pair Terms of Use
+description: Terms of service for the Log Pair add-on. Sets out the conditions of use, disclaimers and related provisions. The Japanese version is official, with an English translation.
 permalink: /products/gwa-log-pair/terms/
 product:
   name: Log Pair

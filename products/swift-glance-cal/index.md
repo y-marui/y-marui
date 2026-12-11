@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Glance Cal
+description: Product page for Glance Cal, a macOS and iOS app that shows Google Calendar events and Google Tasks as widgets, with creating, editing and deleting in the app. Gives support contact and links to the privacy policy and terms.
 permalink: /products/swift-glance-cal/
 product:
   name: Glance Cal

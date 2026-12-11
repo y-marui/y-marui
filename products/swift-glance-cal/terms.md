@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Glance Cal Terms of Use
+description: Terms of use for the Glance Cal app. Covers the one-month free trial, subscription or one-time purchase through the App Store, prohibited actions, disclaimers and governing law. The Japanese version is official, with an English translation.
 permalink: /products/swift-glance-cal/terms/
 product:
   name: Glance Cal

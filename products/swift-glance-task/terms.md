@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Glance Task Terms of Use
+description: Terms of use for the Glance Task app. Covers the six-month free trial, subscription or one-time purchase through the App Store for both macOS and iOS, prohibited actions, disclaimers and governing law. The Japanese version is official, with an English translation.
 permalink: /products/swift-glance-task/terms/
 product:
   name: Glance Task

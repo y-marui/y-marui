@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Focus Scope Terms of Use
+description: Terms of service for the Focus Scope browser extension. Sets out the conditions of use, disclaimers and related provisions. The Japanese version is official, with an English translation.
 permalink: /products/chrome-focus-scope/terms/
 product:
   name: Focus Scope

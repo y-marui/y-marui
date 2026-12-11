@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Library Check for Zotero
+description: Product page for Library Check for Zotero, a Chrome extension that checks whether the paper you are viewing is already saved in Zotero to prevent duplicates. Gives support contact and links to the privacy policy, terms and changelog.
 permalink: /products/chrome-library-check-for-zotero/
 product:
   name: Library Check for Zotero

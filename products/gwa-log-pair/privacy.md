@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Log Pair Privacy Policy
+description: Privacy policy for the Log Pair add-on. Explains which Google Calendar events and settings it processes, what it does not collect, how data is stored, and the permissions it uses. The Japanese version is official, with an English translation.
 permalink: /products/gwa-log-pair/privacy/
 product:
   name: Log Pair

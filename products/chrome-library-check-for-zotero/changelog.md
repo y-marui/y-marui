@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Library Check for Zotero Changelog
+description: Changelog for the Library Check for Zotero extension, listing published changes by date.
 permalink: /products/chrome-library-check-for-zotero/changelog/
 product:
   name: Library Check for Zotero

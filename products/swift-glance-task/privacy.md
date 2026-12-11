@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Glance Task Privacy Policy
+description: Privacy policy for the Glance Task app. Explains which Google Tasks, sign-in credentials and Siri-recognized task details it processes, how they are stored and used, and what is shared. The Japanese version is official, with an English translation.
 permalink: /products/swift-glance-task/privacy/
 product:
   name: Glance Task

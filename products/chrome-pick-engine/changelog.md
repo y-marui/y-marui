@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Pick Engine Changelog
+description: Changelog for the Pick Engine extension, listing published changes by date.
 permalink: /products/chrome-pick-engine/changelog/
 product:
   name: Pick Engine
