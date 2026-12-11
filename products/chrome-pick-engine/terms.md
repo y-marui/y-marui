@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Pick Engine Terms of Use
+description: Terms of use for the Pick Engine extension. Sets out the conditions of use, disclaimers and related provisions. The Japanese version is official, with an English translation.
 permalink: /products/chrome-pick-engine/terms/
 product:
   name: Pick Engine

@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Preprint Publish Tracker Terms of Use
+description: Terms of use for the Preprint Publish Tracker service. Covers invitation and eligibility, free provision without support guarantees, and related conditions and disclaimers. The Japanese version is official, with an English translation.
 permalink: /products/python-preprint-publish-tracker/terms/
 product:
   name: Preprint Publish Tracker

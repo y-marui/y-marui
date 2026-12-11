@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Preprint Publish Tracker
+description: Product page for Preprint Publish Tracker, an invitation-only web service for people with an ac.jp email address. You register preprints you follow and get an email when one is published as a journal article with a DOI. Gives access rules, support contact and links to the privacy policy, terms and changelog.
 permalink: /products/python-preprint-publish-tracker/
 product:
   name: Preprint Publish Tracker

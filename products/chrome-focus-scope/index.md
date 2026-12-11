@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Focus Scope
+description: Product page for Focus Scope, a Chrome extension (also on Firefox) that blocks SNS and time-wasting sites with sprints and day-of-week schedules. Gives support contact and links to the privacy policy, terms and changelog.
 permalink: /products/chrome-focus-scope/
 product:
   name: Focus Scope

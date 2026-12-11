@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Focus Scope Changelog
+description: Changelog for the Focus Scope browser extension, listing published changes by date.
 permalink: /products/chrome-focus-scope/changelog/
 product:
   name: Focus Scope

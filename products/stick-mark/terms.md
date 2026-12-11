@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Stick Mark Terms of Use
+description: Terms of use for the Stick Mark app. Covers the six-month free trial and locking of creating and editing afterwards, App Store purchase and subscription handling, prohibited actions, disclaimers and governing law. The Japanese version is official, with an English translation.
 permalink: /products/stick-mark/terms/
 product:
   name: Stick Mark

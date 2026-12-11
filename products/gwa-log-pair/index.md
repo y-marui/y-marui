@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Log Pair
+description: Product page for Log Pair, a Google Workspace add-on that merges paired calendar events such as clock-in and clock-out events. Gives support contact and links to the privacy policy, terms and changelog.
 permalink: /products/gwa-log-pair/
 product:
   name: Log Pair

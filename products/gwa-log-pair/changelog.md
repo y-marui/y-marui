@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Log Pair Changelog
+description: Changelog for the Log Pair add-on, listing published changes by date.
 permalink: /products/gwa-log-pair/changelog/
 product:
   name: Log Pair

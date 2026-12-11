@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Preprint Publish Tracker Privacy Policy
+description: Privacy policy for the Preprint Publish Tracker service. Explains which account, notification and usage information it processes, why, how it is stored, and what is shared with outside parties. The Japanese version is official, with an English translation.
 permalink: /products/python-preprint-publish-tracker/privacy/
 product:
   name: Preprint Publish Tracker

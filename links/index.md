@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Links
+description: Link collection for the site, grouped into Research & Work, Development and Hobby & Life, shown as link tiles. Each group lists seminars, tools, developer pages, media and other sites.
 permalink: /links/
 link_tiles: true
 ---

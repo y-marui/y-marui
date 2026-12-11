@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Preprint Publish Tracker Changelog
+description: Changelog for the Preprint Publish Tracker service, listing published changes by date.
 permalink: /products/python-preprint-publish-tracker/changelog/
 product:
   name: Preprint Publish Tracker

@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Focus Scope Privacy Policy
+description: Privacy policy for the Focus Scope browser extension. Explains which settings the extension handles on the device, how they are stored, that no data is sent to third parties, and the permissions it uses. The Japanese version is official, with an English translation.
 permalink: /products/chrome-focus-scope/privacy/
 product:
   name: Focus Scope

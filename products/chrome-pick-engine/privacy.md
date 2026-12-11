@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Pick Engine Privacy Policy
+description: Privacy policy for the Pick Engine extension. Explains which settings and search terms it processes inside the browser, how they are stored, what is sent externally, and the permissions it uses. The Japanese version is official, with an English translation.
 permalink: /products/chrome-pick-engine/privacy/
 product:
   name: Pick Engine

@@ -1,3 +1,7 @@
+---
+description: AI context for the personal site published with GitHub Pages (Jekyll, Minima with a custom skin). Covers the repository layout, how the dev-charter subtree is used, the documentation sync rule and the ordering rule for product lists. Read before changing site content or structure.
+---
+
 # AI Context
 
 ## Project Overview

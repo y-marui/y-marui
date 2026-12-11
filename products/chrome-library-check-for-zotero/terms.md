@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Library Check for Zotero Terms of Use
+description: Terms of use for the Library Check for Zotero extension. Sets out the conditions of use, disclaimers and related provisions. The Japanese version is official, with an English translation.
 permalink: /products/chrome-library-check-for-zotero/terms/
 product:
   name: Library Check for Zotero

@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Stick Mark
+description: Product page for Stick Mark, a Markdown notes app for Mac and iPhone that shows a note as a desktop widget and syncs with iCloud. Gives support contact and links to the privacy policy and terms.
 permalink: /products/stick-mark/
 product:
   name: Stick Mark

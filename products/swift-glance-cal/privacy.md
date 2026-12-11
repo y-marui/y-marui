@@ -1,6 +1,7 @@
 ---
 layout: default
 title: Glance Cal Privacy Policy
+description: Privacy policy for the Glance Cal app. Explains which Google Calendar events, Google Tasks and sign-in credentials it processes, how they are stored and used, and what is shared. The Japanese version is official, with an English translation.
 permalink: /products/swift-glance-cal/privacy/
 product:
   name: Glance Cal
