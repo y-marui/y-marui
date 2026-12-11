@@ -1,3 +1,7 @@
+---
+description: Describes the site theme, built on Minima 2.5.1 with a custom skin. Covers header, menu and link behavior, table styling, and how to preview and build the site locally with Jekyll. Read before changing layouts, CSS or JavaScript.
+---
+
 # Site Theme
 
 ## Base and Scope
